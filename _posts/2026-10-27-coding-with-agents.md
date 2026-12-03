@@ -5,7 +5,7 @@ date:   2026-10-26 16:21:00 +0530
 categories: ["general"]
 ---
 
-Traditional code is deterministic. Programming languages had an exactly defined syntax and semantics, and a machine enforced them. In 1978 Dijkstra called formal notation “an amazingly effective tool for ruling out all sorts of nonsense”, in a note arguing against programming in natural language. I have been thinking about that note a lot, because natural language is now how I program with AI.
+Traditional code is deterministic. Programming languages had an exactly defined syntax and semantics, and a machine enforced them. In 1978 Dijkstra called formal notation “an amazingly effective tool for ruling out all sorts of nonsense”, in a note arguing against programming in natural language. I have been thinking about that note a lot, because natural language is now how I work with AI.
 
 <h2>Seventy years of giving up control</h2>
 <p>The history of programming is a history of handing control to the machine, one layer at a time. In assembly you explain to the computer <em>how</em> to do something, step by step. In SQL you mostly say <em>what</em> you want, and the database works out how to get it. Each layer moved us a little further from how and a little closer to what. But whatever we wrote down, at any layer, still meant exactly one thing, because a formal definition sat underneath.</p>
